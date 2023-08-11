@@ -34,8 +34,8 @@ Some details like eyes and eyebrows have a more opaque texture to look better.
 The configuration of the **Vex** can be found in `.minecraft/config/sihywtcamd/overworld.json`.  
 Every **Vex** changes are ***server-side***. This means you don't need the mod on the client to enable these.
 
-* `dieWithEvoker: [true|false]` to enable/disable phantoms phasing and targetting through blocks
-* `naturalSpawnDarkForest: [true|false]` to enable/disable phantoms fear of light
+* `dieWithEvoker: [true|false]` to enable/disable vexes death link with their summoner
+* `naturalSpawnDarkForest: [true|false]` to enable/disable natural spawn of vexes
 
 💭 Note that the configuration of the **Cosmetic** is not set with the configuration of the **Vex**, see [Cosmetic](https://github.com/sf-inc/sihywtcamd/wiki/Cosmetic).  
 **Cosmetic** changes are ***client-side***. This means people on a server can enable it according to their preference.
