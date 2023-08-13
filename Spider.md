@@ -20,7 +20,7 @@ Spiders can **shoot webs**.
 
 ## Description
 
-* Spiders can shoot webs at targets, with a similar behavior to Skeletons.
+* Spiders *(so as Cave Spiders)* can shoot webs at targets, with a similar behavior to Skeletons.
 * This goal has a range of **15 blocks**, and Spiders can switch to normal attacks if close.
 * Web projectiles spawn a **Messy Cobweb** on target.
   * If it doesn't touch a mob, nothing is spawned.
