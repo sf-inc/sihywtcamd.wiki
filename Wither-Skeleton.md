@@ -44,4 +44,5 @@ Every **Wither Skeleton** changes are ***server-side***. This means you don't ne
 
 * `baby: [true|false]` to enable/disable spawn of baby wither skeletons
 * `fireResistant: [true|false]` to enable/disable fire resistance of wither skeletons
-* `fireResistant: [true|false]` to enable/disable fire resistance of wither skeletons
+* `bow: [true|false]` to enable/disable bows for wither skeletons
+* `netheriteSword: [true|false]` to enable/disable netherite swords for wither skeletons
