@@ -1,4 +1,4 @@
-![Blaze](https://static.wikia.nocookie.net/minecraft_fr_gamepedia/images/a/a7/FaceBlaze.png/revision/latest?cb=20111004161855)
+![Magma Cube](https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/69/MagmaCubeFace.png/revision/latest?cb=20190501234829)
 
 # ♨️ Fire Collision
 
