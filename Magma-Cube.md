@@ -7,8 +7,8 @@ Magma Cubes set entities **on fire** on melee attacks.
 ## Description
 
 * When Magma Cubes attack an entity **on collision**, they set the entity on fire.  
-* The entity is on fire for **0 to 3s** depending on their size.  
-  Naturally generated Magma Cubes are of size 0, 1 and 3.
+* The entity is on fire for **1 to 4s** depending on their size.  
+  Naturally generated Magma Cubes are of size 1, 2 and 4.
 
 # Configuration
 
