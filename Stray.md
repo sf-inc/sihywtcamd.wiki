@@ -22,7 +22,7 @@ Strays shoot **Frozen Arrows**.
 
 # Configuration
 
-The configuration of the **Stray** can be found in `.minecraft/config/sihywtcamd/skeleton.json`.  
+The configuration of the **Stray** can be found in `.minecraft/config/sihywtcamd/skeletons.json`.  
 Every **Stray** changes are ***server-side***. This means you don't need the mod on the client to enable these.
 
 * `betterSlowness: [true|false]` to enable/disable increased slowness effect of strays' arrows
