@@ -2,7 +2,7 @@
 
 ## [Blaze](https://github.com/sf-inc/sihywtcamd/wiki/Blaze)
 
-### [♨️ Fire Collision](https://github.com/sf-inc/sihywtcamd/wiki/Blaze#%EF%B8%8Ffire-collision)  
+### [♨️ Fire Attack](https://github.com/sf-inc/sihywtcamd/wiki/Blaze#%EF%B8%8Ffire-attack)  
 
 ## [Ghast](https://github.com/sf-inc/sihywtcamd/wiki/Ghast)
 
