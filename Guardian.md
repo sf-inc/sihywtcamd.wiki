@@ -8,8 +8,8 @@ Guardians can spawn naturally in every **Ocean** biomes.
 
 * **Natural** spawn as a monster.
 * Spawn in group of **1** to **2**.
-* Spawn **2.5x less** frequently than Drowned in Ocean and Cold Ocean biomes.
-* Spawn **5x less** frequently than Drowned, and **2x less** than Dolphins in Warm Ocean biomes.
+* Spawn **2.5x less** frequently than Drowned in Deep Ocean biomes.
+* Spawn **5x less** frequently than Drowned in Ocean biomes.
 
 # 🔇 Silent Kills
 
