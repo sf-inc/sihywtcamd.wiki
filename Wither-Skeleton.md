@@ -35,11 +35,11 @@ Wither Skeletons spawn with a **Netherite Sword**.
 ## Description
 
 Wither Skeletons hold a Netherite Sword instead of a Stone Sword.  
-It has **no chance** to drop.
+It has **2.5%** chance to drop, like Wither Skulls.
 
 # Configuration
 
-The configuration of the **Wither Skeleton** can be found in `.minecraft/config/sihywtcamd/skeleton.json`.  
+The configuration of the **Wither Skeleton** can be found in `.minecraft/config/sihywtcamd/skeletons.json`.  
 Every **Wither Skeleton** changes are ***server-side***. This means you don't need the mod on the client to enable these.
 
 * `baby: [true|false]` to enable/disable spawn of baby wither skeletons
