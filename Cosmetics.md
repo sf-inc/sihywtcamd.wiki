@@ -11,8 +11,8 @@ Some mobs textures are made **translucent**.
 
 # Configuration
 
-The configuration of the **Cosmetic** can be found in `.minecraft/config/sihywtcamd/cosmetic.json`.  
-Every **Cosmetic** changes are ***client-side***. This means people on a server can enable it according to their preference.
+The configuration of the **Cosmetics** can be found in `.minecraft/config/sihywtcamd/cosmetics.json`.  
+Every **Cosmetics** changes are ***client-side***. This means people on a server can enable it according to their preference.
 
 * `translucentAllay: [true|false]` to enable/disable translucent allays texture
 * `translucentGhast: [true|false]` to enable/disable translucent ghasts textures
