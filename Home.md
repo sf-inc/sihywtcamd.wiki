@@ -12,6 +12,11 @@ To easily navigate through the wiki, you can navigate though these categories.
 They match the configuration categories.
 
 ### [Arthropod](https://github.com/sf-inc/sihywtcamd/wiki/Arthropod)
-### [Arthropod](https://github.com/sf-inc/sihywtcamd/wiki/Arthropod)
-### [Arthropod](https://github.com/sf-inc/sihywtcamd/wiki/Arthropod)
-### [Arthropod](https://github.com/sf-inc/sihywtcamd/wiki/Arthropod)
+### [Boss](https://github.com/sf-inc/sihywtcamd/wiki/Boss)
+### [Cosmetic](https://github.com/sf-inc/sihywtcamd/wiki/Cosmetic)
+### [End](https://github.com/sf-inc/sihywtcamd/wiki/End)
+### [Illager](https://github.com/sf-inc/sihywtcamd/wiki/Illager)
+### [Nether](https://github.com/sf-inc/sihywtcamd/wiki/Nether)
+### [Overworld](https://github.com/sf-inc/sihywtcamd/wiki/Overworld)
+### [Skeleton](https://github.com/sf-inc/sihywtcamd/wiki/Skeletons)
+### [Zombie](https://github.com/sf-inc/sihywtcamd/wiki/Zombies)
