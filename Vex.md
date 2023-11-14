@@ -19,7 +19,7 @@ Vexes can spawn naturally in **Dark Forests**.
 * Spawn in group of **2** to **3**.
 * Spawn **4x less** frequently than Spiders or Creepers, but **2.5x more** frequently than Endermen.
 
-# ✨ Cosmetic
+# ✨ Cosmetics
 
 Vexes are **translucent**.
 
@@ -37,5 +37,5 @@ Every **Vex** changes are ***server-side***. This means you don't need the mod o
 * `dieWithEvoker: [true|false]` to enable/disable vexes death link with their summoner
 * `naturalSpawnDarkForest: [true|false]` to enable/disable natural spawn of vexes
 
-💭 Note that the configuration of the **Cosmetic** is not set with the configuration of the **Vex**, see [Cosmetic](https://github.com/sf-inc/sihywtcamd/wiki/Cosmetic).  
-**Cosmetic** changes are ***client-side***. This means people on a server can enable it according to their preference.
+💭 Note that the configuration of the **Cosmetics** is not set with the configuration of the **Vex**, see [Cosmetics](https://github.com/sf-inc/sihywtcamd/wiki/Cosmetics).  
+**Cosmetics** changes are ***client-side***. This means people on a server can enable it according to their preference.
