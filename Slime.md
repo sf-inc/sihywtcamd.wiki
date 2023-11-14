@@ -6,7 +6,7 @@ Slimes can spawn with one **bigger** size.
 
 ## Description
 
-Slimes have a **0 to 16.67%** chance *(depending on local difficulty)* to spawn bigger.
+Slimes have a **5 to 10%** chance *(depending on local difficulty)* to spawn bigger.
 
 # ♻️ Fusion
 
