@@ -18,7 +18,7 @@ Creepers explode when damaged by an explosion.
 
 ## Description
 
-Creepers *(so as Charged Creepers)* don't get damages from explosions anymore.  
+Creepers *(so as Charged Creepers)* don't get damages from explosions anymore, except from Charged Creeper explosions.  
 When affected by an explosion, they ignite instead. This can chain creeper explosions, or at least explosions.
 
 # Configuration
