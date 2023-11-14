@@ -18,7 +18,7 @@ Larvae have a random **speed bonus**.
 
 # Configuration
 
-The **General** configuration can be found in `.minecraft/config/sihywtcamd/arthropod.json`.  
+The **General** configuration can be found in `.minecraft/config/sihywtcamd/arthropods.json`.  
 Every **General** changes are ***server-side***. This means you don't need the mod on the client to enable these.
 
 * `noFallDamage: [true|false]` to enable/disable arthropods fall damage invulnerability
