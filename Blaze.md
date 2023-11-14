@@ -1,6 +1,6 @@
 ![Blaze](https://static.wikia.nocookie.net/minecraft_fr_gamepedia/images/a/a7/FaceBlaze.png/revision/latest?cb=20111004161855)
 
-# ♨️ Fire Collision
+# ♨️ Fire Attack
 
 Blazes set entities **on fire** on melee attacks.
 
@@ -15,4 +15,4 @@ Blazes set entities **on fire** on melee attacks.
 The configuration of the **Blaze** can be found in `.minecraft/config/sihywtcamd/nether.json`.  
 Every **Blaze** changes are ***server-side***. This means you don't need the mod on the client to enable these.
 
-* `blazeFireCollision: [true|false]` to enable/disable fire melee attacks of blazes
+* `fireAttack: [true|false]` to enable/disable fire melee attacks of blazes
