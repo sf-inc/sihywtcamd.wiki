@@ -6,13 +6,14 @@ Spiders can spawn **baby** Spiders on death.
 
 ## Description
 
-* Spiders have a **10%** chance to spawn baby Spiders when they die.
-* It spawns **3 to 8** babies depending on local difficulty and randomness.
-  * It always spawn a minimum of **3** babies.
+* Spiders have a **15%** chance to spawn baby Spiders when they die.
+* It spawns **2 to 7** babies depending on local difficulty and randomness.
+  * It always spawn a minimum of **2** babies.
   * Randomness can add **0 to 2** babies.
   * Local difficulty can add **0 to 3** babies.
-  * So, 3-5 to 6-8 depending on local difficulty.
+  * So, 2-4 to 5-7 depending on local difficulty.
 * Baby spiders have **2x less** health and deal **2x less** damages.
+* They don't drop loot, but drop experience.
 
 # 🕸️ Web Projectiles
 
@@ -30,7 +31,7 @@ Spiders can **shoot webs**.
 
 # Configuration
 
-The configuration of the **Spider** can be found in `.minecraft/config/sihywtcamd/arthropod.json`.  
+The configuration of the **Spider** can be found in `.minecraft/config/sihywtcamd/arthropods.json`.  
 Every **Spider** changes are ***both side***. This means it works only if the server and the client have them enabled.
 
 * `baby: [true|false]` to enable/disable spiders spawning babies on death.  
