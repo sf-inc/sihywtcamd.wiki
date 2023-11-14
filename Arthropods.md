@@ -1,9 +1,9 @@
 # Navigation
 
-## [General](https://github.com/sf-inc/sihywtcamd/wiki/Arthropod-General)
+## [General](https://github.com/sf-inc/sihywtcamd/wiki/Arthropods-General)
 
-### [🪶 No Fall Damage](https://github.com/sf-inc/sihywtcamd/wiki/Arthropod-General#no-fall-damage)  
-### [👟 Quick Larvae](https://github.com/sf-inc/sihywtcamd/wiki/Arthropod-General#quick-larvae)
+### [🪶 No Fall Damage](https://github.com/sf-inc/sihywtcamd/wiki/Arthropods-General#no-fall-damage)  
+### [👟 Quick Larvae](https://github.com/sf-inc/sihywtcamd/wiki/Arthropods-General#quick-larvae)
 
 ## [Spider](https://github.com/sf-inc/sihywtcamd/wiki/Spider)
 
@@ -12,11 +12,12 @@
 
 ## [Cave Spider](https://github.com/sf-inc/sihywtcamd/wiki/Cave-Spider)
 
+### [👶 Babies](https://github.com/sf-inc/sihywtcamd/wiki/Cave-Spider#babies)  
 ### [🏇 Jockey](https://github.com/sf-inc/sihywtcamd/wiki/Cave-Spider#jockey)
 ### [♾️ Natural Spawn](https://github.com/sf-inc/sihywtcamd/wiki/Cave-Spider#%EF%B8%8Fnatural-spawn)
 
 # Configuration
 
-The **Arthropod** configuration can be found in `.minecraft/config/sihywtcamd/arthropod.json`.  
-Every **Arthropod** changes are **almost all** ***server-side***. This means you don't need the mod on the client to enable these.  
+The **Arthropods** configuration can be found in `.minecraft/config/sihywtcamd/arthropods.json`.  
+**Arthropods** changes are **almost all** ***server-side***. This means you don't need the mod on the client to enable these.  
 Spiders configuration is not server-side only, see [Spider](https://github.com/sf-inc/sihywtcamd/wiki/Spider#configuration) page.
