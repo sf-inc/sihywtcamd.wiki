@@ -5,6 +5,10 @@
 ### [🪶 No Fall Damage](https://github.com/sf-inc/sihywtcamd/wiki/Arthropods-General#no-fall-damage)  
 ### [👟 Quick Larvae](https://github.com/sf-inc/sihywtcamd/wiki/Arthropods-General#quick-larvae)
 
+## [Silverfish](https://github.com/sf-inc/sihywtcamd/wiki/Silverfish)
+
+### [🗺️ Infesting Overworld](https://github.com/sf-inc/sihywtcamd/wiki/Silverfish#%EF%B8%8F-infesting-overworld)
+
 ## [Spider](https://github.com/sf-inc/sihywtcamd/wiki/Spider)
 
 ### [👶 Babies](https://github.com/sf-inc/sihywtcamd/wiki/Spider#babies)  
