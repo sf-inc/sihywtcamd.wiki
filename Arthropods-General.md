@@ -7,7 +7,7 @@ Arthropods don't get **fall** damages.
 Every Arthopod mob is invulnerable to fall damages.  
 **Arthropods:** Spider, Cave Spider, Silverfish, Endermite, and Bee.
 
-# 👟 Quick Larvae
+# 👟 Fast Larvae
 
 Larvae have a random **speed bonus**.
 
