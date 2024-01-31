@@ -3,7 +3,7 @@
 ## [General](https://github.com/sf-inc/sihywtcamd/wiki/Arthropods-General)
 
 ### [🪶 No Fall Damage](https://github.com/sf-inc/sihywtcamd/wiki/Arthropods-General#no-fall-damage)  
-### [👟 Quick Larvae](https://github.com/sf-inc/sihywtcamd/wiki/Arthropods-General#quick-larvae)
+### [👟 Fast Larvae](https://github.com/sf-inc/sihywtcamd/wiki/Arthropods-General#fast-larvae)
 
 ## [Silverfish](https://github.com/sf-inc/sihywtcamd/wiki/Silverfish)
 
