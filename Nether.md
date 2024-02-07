@@ -1,23 +1,23 @@
 # Navigation
 
-## [Blaze](https://github.com/sf-inc/sihywtcamd/wiki/Blaze)
+## [[Blaze]]
 
-### [♨️ Fire Attack](https://github.com/sf-inc/sihywtcamd/wiki/Blaze#%EF%B8%8Ffire-attack)  
+### [♨️ Fire Attack](Blaze#%EF%B8%8Ffire-attack)  
 
-## [Ghast](https://github.com/sf-inc/sihywtcamd/wiki/Ghast)
+## [[Ghast]]
 
-### [💖 Increased Health](https://github.com/sf-inc/sihywtcamd/wiki/Ghast#increased-health)
+### [💖 Increased Health](Ghast#increased-health)
 
-## [Magma Cube](https://github.com/sf-inc/sihywtcamd/wiki/Magma-Cube)
+## [[Magma Cube]]
 
-### [♨️ Fire Collision](https://github.com/sf-inc/sihywtcamd/wiki/Magma-Cube#%EF%B8%8Ffire-collision)
+### [♨️ Fire Collision](Magma-Cube#%EF%B8%8Ffire-collision)
 
-## [Piglin](https://github.com/sf-inc/sihywtcamd/wiki/Piglin)
+## [[Piglin]]
 
-### [🥇 Golden Armor](https://github.com/sf-inc/sihywtcamd/wiki/Piglin#golden-armor)
-### [🏇 Jockey](https://github.com/sf-inc/sihywtcamd/wiki/Piglin#jockey)
+### [🥇 Golden Armor](Piglin#golden-armor)
+### [🏇 Jockey](Piglin#jockey)
 
 # Configuration
 
 The **Nether** configuration can be found in `.minecraft/config/sihywtcamd/nether.json`.  
-Every **Nether** changes are ***server-side***. This means you don't need the mod on the client to enable these.
+**Nether** changes are **all** ***server-side***. This means you don't need the mod on the client to enable these.
