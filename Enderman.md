@@ -2,12 +2,16 @@
 
 # 🙈​ Blindness Attack
 
-Endermen deal **blindness** on attacks.
+Endermen can deal **Blindness** on attack.
 
 ## Description
 
-* When Endermen attack a player, they give it the **blindness** effect.  
-* The player has blindness for **5s**.
+* When Endermen attack a player, they have **50%** chance to give it the Blindness effect.  
+* The effect lasts **1.5 to 5s** depending on local difficulty and randomness.
+  * It always lasts a minimum of **1.5s**.
+  * Randomness can add **2s**.
+  * Local difficulty can add **1.5s**.
+  * So, it lasts 1.5-3.5s to 3-5s depending on local difficulty.
 
 # Configuration
 
