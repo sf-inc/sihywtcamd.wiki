@@ -20,6 +20,15 @@ Phantoms are **repelled** by the light.
 Phantoms cancel their attack and go back in the sky when passing through a block with a light level **greater** than **10**.  
 Note that holding a light source might make light with a shader, but it doesn't place the light source. This **won't** repel Phantoms.
 
+# 🏙️ Spawn in End Cities
+
+Phantoms can spawn in **End Cities**.
+
+## Description
+
+Phantoms can spawn in End Cities.  
+To limit their number, it checks if there is an End Rod nearby to successfully spawn.
+
 # ✨ Cosmetics
 
 Phantoms are **translucent**.
@@ -35,6 +44,7 @@ Every **Phantom** changes are ***server-side***. This means you don't need the m
 
 * `throughBlocks: [true|false]` to enable/disable phantoms phasing and targetting through blocks
 * `lightFear: [true|false]` to enable/disable phantoms fear of light
+* `spawnInEndCities: [true|false]` to enable/disable phantoms spawning in end cities
 
 💭 Note that the configuration of the **Cosmetics** is not set with the configuration of the **Phantom**, see [Cosmetics](https://github.com/sf-inc/sihywtcamd/wiki/Cosmetics).  
 **Cosmetics** changes are ***client-side***. This means people on a server can enable it according to their preference.
