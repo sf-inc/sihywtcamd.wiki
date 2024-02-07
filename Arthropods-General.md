@@ -4,6 +4,9 @@
 ![Endermite](https://minecraft.wiki/images/EndermiteFace.png?81aeb)
 ![Bee](https://minecraft.wiki/images/BeeFace.png?7220c)
 
+General configuration applies to **every** Arthropod mob, unless explicitely specified.  
+**Arthropods:** Spider, Cave Spider, Silverfish, Endermite, and Bee.
+
 # 🪶 No Fall Damage
 
 Arthropods don't get **fall** damages.
@@ -11,7 +14,6 @@ Arthropods don't get **fall** damages.
 ## Description
 
 Every Arthopod mob is invulnerable to fall damages.  
-**Arthropods:** Spider, Cave Spider, Silverfish, Endermite, and Bee.
 
 # 👟 Fast Larvae
 
