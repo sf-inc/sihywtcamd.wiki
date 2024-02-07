@@ -1,11 +1,17 @@
+![Skeleton](https://minecraft.wiki/images/SkeletonFace.png?652cd)
+![Stray](https://minecraft.wiki/images/StrayFace.png?8705e)
+![Wither Skeleton](https://minecraft.wiki/images/WitherSkeletonFace.png?7d89f)
+
+General configuration applies to **every** Skeleton mob, unless explicitely specified.  
+**Skeletons:** Skeleton, Stray, and Wither Skeleton.
+
 # 💨 Flee Goal
 
 Skeletons can flee players.  
 
 ## Description
 
-* Every Skeleton mob have a flee players goal.  
-  **Skeletons:** Skeleton, Stray, and Wither Skeleton.
+* Every Skeleton mob have a flee players goal.
 * The goal is to flee the player to **4 blocks**.
 * The goal is active only if the Skeleton mob is holding a **Bow**.
 
@@ -15,8 +21,7 @@ Skeletons can **swim** to their target.
 
 ## Description
 
-* Every Skeleton mob have a custom swim goal.  
-  **Skeletons:** Skeleton, Stray, and Wither Skeleton.
+* Every Skeleton mob have a custom swim goal.
 * When their target is swimming above them, they try to swim up **(slowly)**.  
   If a skeleton has no target, it keeps sinking.
 
