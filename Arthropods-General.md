@@ -1,3 +1,9 @@
+![Spider](https://minecraft.wiki/images/SpiderFace.png?fcefb)
+![Cave Spider](https://minecraft.wiki/images/CaveSpiderFace.png?e9f2d)
+![Silverfish](https://minecraft.wiki/images/SilverfishFace.png?1f7e0)
+![Endermite](https://minecraft.wiki/images/EndermiteFace.png?81aeb)
+![Bee](https://minecraft.wiki/images/BeeFace.png?7220c)
+
 # 🪶 No Fall Damage
 
 Arthropods don't get **fall** damages.
