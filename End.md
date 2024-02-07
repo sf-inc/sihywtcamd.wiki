@@ -1,17 +1,17 @@
 # Navigation
 
-## [Enderman](https://github.com/sf-inc/sihywtcamd/wiki/Enderman)
+## [[Enderman]]
 
-### [🙈​ Blindness Attack](https://github.com/sf-inc/sihywtcamd/wiki/Enderman#blindness-attack)  
+### [🙈​ Blindness Attack](Enderman#blindness-attack)  
 
-## [Endermite](https://github.com/sf-inc/sihywtcamd/wiki/Endermite)
+## [[Endermite]]
 
-### [🪻​​ Infesting Chorus Plants](https://github.com/sf-inc/sihywtcamd/wiki/Endermite#infesting-chorus-plants)
-### [💨​​ Teleport Attack](https://github.com/sf-inc/sihywtcamd/wiki/Endermite#teleport-attack)
+### [🪻​​ Infesting Chorus Plants](Endermite#infesting-chorus-plants)
+### [💨​​ Teleport Attack](Endermite#teleport-attack)
 
-## [Shulker](https://github.com/sf-inc/sihywtcamd/wiki/Shulker)
+## [[Shulker]]
 
-### [🍂​ Cancelling Levitation Bullets](https://github.com/sf-inc/sihywtcamd/wiki/Shulker#cancelling-levitation-bullets)
+### [🍂​ Cancelling Levitation Bullets](Shulker#cancelling-levitation-bullets)
 
 # Configuration
 
