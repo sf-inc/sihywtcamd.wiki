@@ -1,13 +1,19 @@
 # Navigation
 
-## [Wither](https://github.com/sf-inc/sihywtcamd/wiki/Wither)
+## [[Ender Dragon]]
 
-### [💖 Increased Health](https://github.com/sf-inc/sihywtcamd/wiki/Wither#increased-health)  
-### [⛈️ Stormy Weather](https://github.com/sf-inc/sihywtcamd/wiki/Wither#%EF%B8%8F-stormy-weather)
-### [💥 Explosion](https://github.com/sf-inc/sihywtcamd/wiki/Wither#explosion)
-### [💀​ Reinforcement Call](https://github.com/sf-inc/sihywtcamd/wiki/Wither#-reinforcements-call)
+### [👻​ Reinforcement Call](Ender-Dragon#reinforcement-call)
+### [🤪​​ Enderman Madness](Ender-Dragon#enderman-madness)
+### [💎​ End Crystals Summoning](Ender-Dragon#end-crystals-summoning)
+
+## [[Wither]]
+
+### [💖 Increased Health](Wither#increased-health)
+### [⛈️ Stormy Weather](Wither#%EF%B8%8F-stormy-weather)
+### [💥 Explosion](Wither#explosion)
+### [💀​ Reinforcement Call](Wither#-reinforcements-call)
 
 # Configuration
 
 The **Bosses** configuration can be found in `.minecraft/config/sihywtcamd/bosses.json`.  
-Every **Bosses** change is ***server-side***. This means you don't need the mod on the client to enable these.
+**Bosses** change are **all** ***server-side***. This means you don't need the mod on the client to enable these.
