@@ -6,7 +6,7 @@
 ### [🪨​ Increased Knockback Resistance](Zombies-General#-increased-knockback-resistance)
 ### [🧟​​ More Reinforcements](Zombies-General#-more-reinforcements)
 ### [🧬​​ Attributes Variations](Zombies-General#-attributes-variations)
-### [🪨​ Increased Knockback Resistance](Zombies-General#-baby-tower)
+### [🗼​​​ Baby Tower](Zombies-General#-baby-tower)
 
 ## [[Husk]]
 
