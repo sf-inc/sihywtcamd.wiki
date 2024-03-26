@@ -1,4 +1,8 @@
 * [[Home]]
+* [[Mod Compatibility]]
+
+## Features
+
 * [[Arthropods]]
 * [[Bosses]]
 * [[Cosmetics]]
