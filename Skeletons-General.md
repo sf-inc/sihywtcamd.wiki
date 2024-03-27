@@ -5,6 +5,25 @@
 General configuration applies to **every** Skeleton mob, unless explicitely specified.  
 **Skeletons:** Skeleton, Stray, and Wither Skeleton.
 
+# 👶 Baby
+
+Skeletons can spawn **baby**.
+
+## Description
+
+Every Skeleton mob, except the Wither Skeleton, have a **10%** chance to spawn baby.  
+This doesn't apply to **Wither Skeletons**, that have their own config and spawn chance.
+
+# ⏩​ Baby Quick Attack
+
+Baby Skeletons shoot **valve** of arrows.
+
+## Description
+
+* Every baby Skeleton mob starts shooting every **1.5s** *(instead of 1s for adult in Hard difficulty)*
+* Then, they will shoot **3** arrows in a row, with **0.4 to 0.6s** of delay
+* The accuracy and power of the arrows are **proportional** to the duration of the shot
+
 # 💨 Flee Goal
 
 Skeletons can flee players.  
@@ -30,5 +49,7 @@ Skeletons can **swim** to their target.
 The **General** configuration can be found in `.minecraft/config/sihywtcamd/skeletons.json`.  
 Every **General** changes are ***server-side***. This means you don't need the mod on the client to enable these.
 
+* `baby: [true|false]` to enable/disable baby skeletons spawn
+* `babyQuickAttackGoal: [true|false]` to enable/disable baby skeletons specific bow attack
 * `fleeGoal: [true|false]` to enable/disable skeletons flee goal
 * `swimGoal: [true|false]` to enable/disable skeletons swim goal
