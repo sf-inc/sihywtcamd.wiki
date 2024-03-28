@@ -1,3 +1,8 @@
+![Blaze](https://minecraft.wiki/images/BlazeFace.png?f7846)
+![Ghast](https://minecraft.wiki/images/GhastFace.png?d79ae)
+![Magma Cube](https://minecraft.wiki/images/MagmaCubeFace.png?a7eb5)
+![Piglin](https://minecraft.wiki/images/thumb/PiglinFace.png/94px-PiglinFace.png?67e0d)
+
 # Navigation
 
 ## [[Blaze]]
