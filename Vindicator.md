@@ -1,4 +1,4 @@
-![Vindicator](https://minecraft.wiki/images/VindicatorFace.png?7678b)
+![Vindicator](https://minecraft.wiki/images/VindicatorFace.png?a2eeb)
 
 # 🏴​​​ Spawn in Patrols
 
