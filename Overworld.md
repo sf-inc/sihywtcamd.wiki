@@ -1,19 +1,14 @@
+![Creeper](https://minecraft.wiki/images/CreeperFace.png?bd6b1)
+![Slime](https://minecraft.wiki/images/SlimeFace.png?0daaf)
+![Vex](https://minecraft.wiki/images/thumb/VexFace.png/63px-VexFace.png?8cf84)
+![Guardian](https://minecraft.wiki/images/GuardianFace.png?2168d)
+
 # Navigation
-
-## [General](Overworld-General)
-
-### [😨 Less Fear](Overworld-General#less-fear)  
-### [😠 Hostility](Overworld-General#-hostility)
 
 ## [[Creeper]]
 
 ### [🎆 Explosion Effects](Creeper#-explosion-effects)  
 ### [💥 Chain Explosions](Creeper#-chain-explosions)
-
-## [[Phantom]]
-
-### [🧱 Through the Blocks](Phantom#through-the-blocks)
-### [🕯️ Fear of Light](Phantom#%EF%B8%8F-fear-of-light)
 
 ## [[Slime]]
 
