@@ -1,3 +1,6 @@
+![Ender Dragon](https://minecraft.wiki/images/EnderdragonFace.png?0c1e7)
+![Wither](https://minecraft.wiki/images/WitherFace.png?3a0a0)
+
 # Navigation
 
 ## [[Ender Dragon]]
