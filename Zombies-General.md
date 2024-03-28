@@ -7,15 +7,6 @@
 General configuration applies to **every** Zombie mob, unless explicitely specified.  
 **Zombies:** Zombie, Zombie Villager, Drowned, Husk, and Zombified Piglin.
 
-# ❤️‍🩹​ Steal Health
-
-Zombies **steal health** of their target on attack.
-
-## Description
-
-* Every Zombie mob **heal** as much as they damage.
-* They can't heal more than their maximum health.
-
 # 🪨​ Increased Knockback Resistance
 
 Zombies have an increased **Knockback Resistance**.
@@ -33,6 +24,14 @@ Zombies have an increased chance to **Call Reinforcements**.
 
 * Every Zombie mob have a random chance to Call Reinforcements of **20 to 40%**.
 * This **replaces** the vanilla base value which was 0 to 10%.
+
+# ​🟰​​​ Same Type Reinforcement
+
+Zombies can Call Reinforcement of the **same type**.
+
+## Description
+
+Every Zombie mob have a **50%** chance to Call Reinforcement of the same Zombie type, instead of a regular Zombie.
 
 # 🧬​​ Attributes Variations
 
@@ -82,8 +81,8 @@ Baby Zombies can spawn **riding** another baby Zombie.
 The **General** configuration can be found in `.minecraft/config/sihywtcamd/zombies.json`.  
 Every **General** change is ***server-side***. This means you don't need the mod on the client to enable these.
 
-* `attackHeal: [true|false]` to enable/disable zombies stealing health
 * `moreKnockbackResistance: [true|false]` to enable/disable zombies' increased knockback resistance
 * `spawnMoreReinforcement: [true|false]` to enable/disable zombies' increased reinforcements call chance
+* `sameTypeReinforcement: [true|false]` to enable/disable zombies' reinforcements of the same type
 * `attributeVariations: [true|false]` to enable/disable zombies' attributes variations
 * `babyTowerHeight: [0-9]` to set the maximum number of baby zombies spawning on top of a baby zombie *(0 disables it)*
