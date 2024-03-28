@@ -3,12 +3,14 @@
 
 ## Features
 
+* [[General]]
 * [[Arthropods]]
+* [[Skeletons]]
+* [[Undead]]
+* [[Zombies]]
+* [[Illagers]]
+* [[Overworld]]
+* [[Nether]]
+* [[End]]
 * [[Bosses]]
 * [[Cosmetics]]
-* [[End]]
-* [[Illagers]]
-* [[Nether]]
-* [[Overworld]]
-* [[Skeletons]]
-* [[Zombies]]
