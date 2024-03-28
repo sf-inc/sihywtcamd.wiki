@@ -22,6 +22,7 @@ The game can crash if the mod is 💥
 <summary>Fully compatible ✅</summary>
 <br>
 
+* **Enderman Overhaul:** ✅
 * **Nyx spiders:** ✅
 * **Random mob effects:** ✅ Be aware that some mobs can spawn with random bonus in my mod, and the potion effect of this mod will add on top of that
 * **Rotten Creatures:** ✅
@@ -33,7 +34,6 @@ The game can crash if the mod is 💥
 <br>
 
 * **Creeper Overhaul:** ⚠️ Chain explosion should work. Explosion effects should apply only to regular Creepers.
-* **Enderman Overhaul:** ⚠️ My changes are Enderman specific **for now**. I just found how to make this more compatible, so it's going to be compatible in the next version! *(releasing soon)*
 * **Illager invasion:** ⚠️ It introduces new types of illagers, so none of my changes will apply to them, unless the *General Overworld* `mobsLessFear`, as I don't have *General Illager* changes yet
 * **Mutant monsters:** ⚠️ Mutant monsters are not based on zombies, skeletons, etc. So the changes specific to zombies, etc won't apply to these new mob types. However, more general config will be, such as *General Overworld* for example
 </details>
