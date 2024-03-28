@@ -1,3 +1,7 @@
+![Enderman](https://minecraft.wiki/images/EndermanFace.png?804f2)
+![Endermite](https://minecraft.wiki/images/EndermiteFace.png?81aeb)
+![Shulker](https://minecraft.wiki/images/ShulkerFace.png?ded82)
+
 # Navigation
 
 ## [[Enderman]]
