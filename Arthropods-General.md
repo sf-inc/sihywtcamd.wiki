@@ -21,8 +21,9 @@ Larvae have a random **speed bonus**.
 
 ## Description
 
-* Baby Silverfishes and baby Endermites spawn with a **random** speed bonus.
-* The randomness is weighted by the local difficulty, for a bonus of **0 to 50%** their initial speed.
+* Baby Silverfishes and baby Endermites spawn with a speed bonus of **0 to 50%** their initial speed, depending on local difficulty and randomness.
+  * Local difficulty can add **0 to 25%**.
+  * Randomness can add **0 to 25%**.
 
 # Configuration
 
