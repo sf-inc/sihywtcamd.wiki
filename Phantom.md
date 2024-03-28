@@ -1,4 +1,4 @@
-![Phantom](https://static.wikia.nocookie.net/minecraft_fr_gamepedia/images/f/fc/FacePhantom.png/revision/latest?cb=20180503194656)
+![Phantom](https://minecraft.wiki/images/PhantomFace.png?08372)
 
 # 🧱 Through the Blocks
 
@@ -26,8 +26,8 @@ Phantoms can spawn in **End Cities**.
 
 ## Description
 
-Phantoms can spawn in End Cities.  
-To limit their number, it checks if there is an End Rod nearby to successfully spawn.
+* Phantoms can spawn in End Cities in group of **2 to 3**.
+* They spawn only **above y=84**.
 
 # ✨ Cosmetics
 
@@ -39,12 +39,12 @@ The phantom texture has an opacity of **50%**.
 
 # Configuration
 
-The configuration of the **Phantom** can be found in `.minecraft/config/sihywtcamd/overworld.json`.  
-Every **Phantom** changes are ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Phantom** can be found in `.minecraft/config/sihywtcamd/undead.json`.  
+Every **Phantom** change is ***server-side***. This means you don't need the mod on the client to enable these.
 
 * `throughBlocks: [true|false]` to enable/disable phantoms phasing and targetting through blocks
 * `lightFear: [true|false]` to enable/disable phantoms fear of light
 * `spawnInEndCities: [true|false]` to enable/disable phantoms spawning in end cities
 
-💭 Note that the configuration of the **Cosmetics** is not set with the configuration of the **Phantom**, see [Cosmetics](https://github.com/sf-inc/sihywtcamd/wiki/Cosmetics).  
+💭 Note that the configuration of the **Cosmetics** is not set with the configuration of the **Phantom**, see [[Cosmetics]].  
 **Cosmetics** changes are ***client-side***. This means people on a server can enable it according to their preference.
