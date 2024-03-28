@@ -1,4 +1,4 @@
-![Pillager](https://minecraft.wiki/images/PillagerFace.png?b5824)
+![Pillager](https://minecraft.wiki/images/PillagerFace.png?7f2f5)
 
 # 🛡️​​​ More Common Piercing
 
