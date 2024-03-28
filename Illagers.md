@@ -1,3 +1,10 @@
+![Pillager](https://minecraft.wiki/images/PillagerFace.png?7f2f5)
+![Vindicator](https://minecraft.wiki/images/VindicatorFace.png?a2eeb)
+![Evoker](https://minecraft.wiki/images/EvokerFace.png?e5d9f)
+![Illusioner](https://minecraft.wiki/images/thumb/IllusionerFace.png/56px-IllusionerFace.png?06d77)
+![Ravager](https://minecraft.wiki/images/RavagerFace.png?c6381)
+![Witch](https://minecraft.wiki/images/WitchFace.png?80374)
+
 # Navigation
 
 ## [[Pillager]]
