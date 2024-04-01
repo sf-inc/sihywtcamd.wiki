@@ -49,5 +49,5 @@ No **known** mod that is fully feature incompatible, without causing crashes.
 <summary>Crash 💥</summary>
 <br>
 
-No **known** mod incompatibilty, that would cause the game to crash.
+* **Mob Variants:** 💥
 </details>
