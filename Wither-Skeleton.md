@@ -9,15 +9,6 @@ Wither Skeletons can spawn **baby**.
 * Wither Skeletons have a **20%** chance to spawn baby.
 * They are smaller, like any baby mob, so they can walk under **2 blocks** height.
 
-# 🔥 Fire Resistant
-
-Wither Skeletons are **fire resistant**.
-
-## Description
-
-Wither Skeletons don't get damage from fire.  
-This includes being on fire, in fire, in lava, or walking on hot floors.
-
 # 🏹 Bow
 
 Wither Skeletons can spawn with a **Bow**.
@@ -43,6 +34,5 @@ The configuration of the **Wither Skeleton** can be found in `.minecraft/config/
 Every **Wither Skeleton** changes are ***server-side***. This means you don't need the mod on the client to enable these.
 
 * `baby: [true|false]` to enable/disable spawn of baby wither skeletons
-* `fireResistant: [true|false]` to enable/disable fire resistance of wither skeletons
 * `bow: [true|false]` to enable/disable bows for wither skeletons
 * `netheriteSword: [true|false]` to enable/disable netherite swords for wither skeletons
