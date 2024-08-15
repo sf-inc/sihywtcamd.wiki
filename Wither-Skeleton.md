@@ -19,14 +19,14 @@ Wither Skeletons can spawn with a **Bow**.
   Babies can't hold Bows, so the chances actually drop back to 20% if babies are enabled.
 * Arrows shot by Wither Skeletons are on fire *(this is a Minecraft feature)*.
 
-# ⚔️ Netherite Sword
+# ⚔️ Iron Sword
 
-Wither Skeletons spawn with a **Netherite Sword**.
+Wither Skeletons spawn with an **Iron Sword**.
 
 ## Description
 
-Wither Skeletons hold a Netherite Sword instead of a Stone Sword.  
-It has **2.5%** chance to drop, like Wither Skulls.
+Wither Skeletons hold an Iron Sword instead of a Stone Sword.  
+It has **5%** chance to drop, 2x more than Wither Skulls.
 
 # Configuration
 
@@ -35,4 +35,4 @@ Every **Wither Skeleton** changes are ***server-side***. This means you don't ne
 
 * `baby: [true|false]` to enable/disable spawn of baby wither skeletons
 * `bow: [true|false]` to enable/disable bows for wither skeletons
-* `netheriteSword: [true|false]` to enable/disable netherite swords for wither skeletons
+* `ironSword: [true|false]` to enable/disable netherite swords for wither skeletons
