@@ -21,4 +21,4 @@ The configuration of the **Spider** can be found in `.minecraft/config/sihywtcam
 Every **Spider** change is ***both side***. This means it works only if the server and the client have them enabled.
 
 * `baby: [true|false]` to enable/disable spiders spawning babies on death.  
-  NB: if enabled on the server and not on the client, it will works but baby spiders will have the same size as adults!
+  ⚠️ Clients need the mod to join the server with this config enabled!
