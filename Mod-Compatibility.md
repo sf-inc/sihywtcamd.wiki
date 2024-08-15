@@ -23,10 +23,11 @@ The game can crash if the mod is 💥
 <br>
 
 * **Enderman Overhaul:** ✅
+* **Mob Variants:** ✅
 * **Nyx spiders:** ✅
 * **Random mob effects:** ✅ Be aware that some mobs can spawn with random bonus in my mod, and the potion effect of this mod will add on top of that
 * **Rotten Creatures:** ✅
-* **Skeletal Remains:** ✅ Note that the Spectral arrows, which should be only for regular Skeletons, can apply to any of these new skeletons.
+* **Skeletal Remains:** ✅ Note that the Spectral arrows, which should be only for regular Skeletons, can apply to any of these new skeletons, except for the Charred Skeleton, which will have same features than the Wither Skeleton.
 </details>
 
 <details>
@@ -49,5 +50,5 @@ No **known** mod that is fully feature incompatible, without causing crashes.
 <summary>Crash 💥</summary>
 <br>
 
-* **Mob Variants:** 💥
+No **known** mod causes crashes.
 </details>
