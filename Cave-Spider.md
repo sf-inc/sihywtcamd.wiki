@@ -41,9 +41,9 @@ Cave Spiders can spawn naturally in **caves**.
 # Configuration
 
 The configuration of the **Cave Spider** can be found in `.minecraft/config/sihywtcamd/arthropods.json`.  
-Every **Cave Spider** change is ***server-side***. This means you don't need the mod on the client to enable these.
+Almost every **Cave Spider** change is ***server-side***. This means you don't need the mod on the client to enable these.
 
 * `baby: [true|false]` to enable/disable cave spiders spawning babies on death.  
-  NB: if enabled on the server and not on the client, it will works but baby cave spiders will have the same size as adults!
+  ⚠️ Clients need the mod to join the server with this config enabled!
 * `jockey: [true|false]` to enable/disable spawn of cave spider jockeys
 * `naturalSpawn: [true|false]` to enable/disable natural spawn of cave spiders
