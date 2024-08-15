@@ -18,16 +18,14 @@
 
 ## [[Stray]]
 
-### [🐌 Better Slowness](Stray#better-slowness)
 ### [🥶 Frozen Arrows](Stray#frozen-arrows)
 ### [❄️ Cold Biome Spawn](Stray#%EF%B8%8F-cold-biome-spawn)
 
 ## [[Wither Skeleton]]
 
 ### [👶 Baby](Wither-Skeleton#baby)
-### [🔥 Fire Resistant](Wither-Skeleton#-fire-resistant)
 ### [🏹 Bow](Wither-Skeleton#bow)
-### [⚔️ Netherite Sword](Wither-Skeleton#%EF%B8%8F-netherite-sword)
+### [⚔️ Iron Sword](Wither-Skeleton#%EF%B8%8F-iron-sword)
 
 ## [[Skeleton Horse]]
 
