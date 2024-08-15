@@ -47,9 +47,10 @@ Skeletons can **swim** to their target.
 # Configuration
 
 The **General** configuration can be found in `.minecraft/config/sihywtcamd/skeletons.json`.  
-Every **General** changes are ***server-side***. This means you don't need the mod on the client to enable these.
+Almost every **General** changes are ***server-side***. This means you don't need the mod on the client to enable these.
 
 * `baby: [true|false]` to enable/disable baby skeletons spawn
+  ⚠️ Clients need the mod to join the server with this config enabled!
 * `babyQuickAttackGoal: [true|false]` to enable/disable baby skeletons specific bow attack
 * `fleeGoal: [true|false]` to enable/disable skeletons flee goal
 * `swimGoal: [true|false]` to enable/disable skeletons swim goal
