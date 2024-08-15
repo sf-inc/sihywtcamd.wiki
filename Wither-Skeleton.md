@@ -31,8 +31,9 @@ It has **5%** chance to drop, 2x more than Wither Skulls.
 # Configuration
 
 The configuration of the **Wither Skeleton** can be found in `.minecraft/config/sihywtcamd/skeletons.json`.  
-Every **Wither Skeleton** changes are ***server-side***. This means you don't need the mod on the client to enable these.
+Almost every **Wither Skeleton** changes is ***server-side***. This means you don't need the mod on the client to enable these.
 
 * `baby: [true|false]` to enable/disable spawn of baby wither skeletons
+  ⚠️ Clients need the mod to join the server with this config enabled!
 * `bow: [true|false]` to enable/disable bows for wither skeletons
 * `ironSword: [true|false]` to enable/disable netherite swords for wither skeletons
