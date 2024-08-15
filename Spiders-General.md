@@ -24,3 +24,4 @@ The **General** configuration can be found in `.minecraft/config/sihywtcamd/arth
 Every **General** change is ***both side***. This means it works only if the server and the client have them enabled.
 
 * `webProjectileGoal: [true|false]` to enable/disable spiders ability to shoot webs
+  ⚠️ Clients need the mod to join the server with this config enabled!
