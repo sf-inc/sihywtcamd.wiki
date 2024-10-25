@@ -32,8 +32,7 @@ This doesn't affect their speed alone or when ridden by players, as players ride
 
 # Configuration
 
-The configuration of the **Zombie Horse** can be found in `.minecraft/config/sihywtcamd/zombies.json`.  
-Every **Zombie Horse** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Zombie Horse** can be found in `.minecraft/config/sihywtcamd/zombies.json`.
 
 * `zombieHorseTrap: [true|false]` to enable/disable zombie horse trap spawn
 * `increasedSpeed: [true|false]` to enable/disable zombie horses increased speed
