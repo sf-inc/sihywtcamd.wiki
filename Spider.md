@@ -1,6 +1,6 @@
 ![Spider](https://minecraft.wiki/images/SpiderFace.png?fcefb)
 
-# 👶 Babies
+# 🤰 Babies on Death
 
 Spiders can spawn **baby** Spiders on death.
 
@@ -15,10 +15,20 @@ Spiders can spawn **baby** Spiders on death.
 * Baby spiders have **2x less** health and deal **2x less** damages.
 * They don't drop loot, but drop experience.
 
+# 👶​ Group of Babies
+
+Spiders can naturally spawn **baby** with others.
+
+## Description
+
+* Spiders have **10%** chance to spawn baby.
+* When they do, they spawn with **2** others babies *(whom don't count in the spawn group)*.
+* Baby spiders have **2x less** health and deal **2x less** damages.
+* They don't drop loot, but drop experience.
+
 # Configuration
 
-The configuration of the **Spider** can be found in `.minecraft/config/sihywtcamd/arthropods.json`.  
-Every **Spider** change is ***both side***. This means it works only if the server and the client have them enabled.
+The configuration of the **Spider** can be found in `.minecraft/config/sihywtcamd_extensions/arthropods.json`.
 
-* `baby: [true|false]` to enable/disable spiders spawning babies on death.  
-  ⚠️ Clients need the mod to join the server with this config enabled!
+* `babyOnDeath: [true|false]` to enable/disable spiders spawning babies on death.
+* `babySpawnGroup: [true|false]` to enable/disable spiders spawning in group of babies.
