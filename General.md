@@ -26,8 +26,7 @@ This avoids for example a Horsemen to take damage because its Horse didn't take 
 
 # Configuration
 
-The **General** configuration can be found in `.minecraft/config/sihywtcamd/general.json`.  
-Every **General** changes is ***server-side***. This means you don't need the mod on the client to enable these.
+The **General** configuration can be found in `.minecraft/config/sihywtcamd/general.json`.
 
 * `mobsLessFear: [true|false]` to enable/disable mobs being not afraid of hurt mobs
 * `merchantHostility: [true|false]` to enable/disable more hostility toward villagers
