@@ -19,5 +19,4 @@
 
 # Configuration
 
-The **End** configuration can be found in `.minecraft/config/sihywtcamd/end.json`.  
-Every **End** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The **End** configuration can be found in `.minecraft/config/sihywtcamd/end.json`.
