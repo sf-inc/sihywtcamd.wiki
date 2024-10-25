@@ -33,8 +33,7 @@ End Crystals are **summoned** when the Ender Dragon's health is below thresholds
 
 # Configuration
 
-The configuration of the **Ender Dragon** can be found in `.minecraft/config/sihywtcamd/bosses.json`.  
-Every **Ender Dragon** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Ender Dragon** can be found in `.minecraft/config/sihywtcamd/bosses.json`.
 
 * `crystalDestructionSpawnsPhantom: [true|false]` to enable/disable phantoms spawning on end crystal destruction
 * `controlEndermanWhenLanding: [true|false]` to enable/disable enderman madness when the ender dragon is sitting
