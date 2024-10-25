@@ -7,7 +7,8 @@ General configuration applies to **every** Skeleton mob, unless explicitely spec
 
 # 👶 Baby
 
-Skeletons can spawn **baby**.
+Skeletons can spawn **baby**.  
+-> *In EXTENSIONS mod!* 🧩​
 
 ## Description
 
@@ -16,7 +17,8 @@ This doesn't apply to **Wither Skeletons**, that have their own config and spawn
 
 # ⏩​ Baby Quick Attack
 
-Baby Skeletons shoot **valve** of arrows.
+Baby Skeletons shoot **valve** of arrows.  
+-> *In EXTENSIONS mod!* 🧩​
 
 ## Description
 
@@ -41,16 +43,14 @@ Skeletons can **swim** to their target.
 ## Description
 
 * Every Skeleton mob have a custom swim goal.
-* When their target is swimming above them, they try to swim up **(slowly)**.  
+* When their target is swimming above them, they try to swim up *(slowly)*.  
   If a skeleton has no target, it keeps sinking.
 
 # Configuration
 
-The **General** configuration can be found in `.minecraft/config/sihywtcamd/skeletons.json`.  
-Almost every **General** changes are ***server-side***. This means you don't need the mod on the client to enable these.
+The **General** configuration can be found in `.minecraft/config/sihywtcamd/skeletons.json` and `.minecraft/config/sihywtcamd_extensions/skeletons.json`.
 
-* `baby: [true|false]` to enable/disable baby skeletons spawn  
-  ⚠️ Clients need the mod to join the server with this config enabled!
-* `babyQuickAttackGoal: [true|false]` to enable/disable baby skeletons specific bow attack
+* `baby: [true|false]` to enable/disable baby skeletons spawn ***(EXTENSIONS)*** 🧩​
+* `babyQuickAttackGoal: [true|false]` to enable/disable baby skeletons specific bow attack ***(EXTENSIONS)*** 🧩​
 * `fleeGoal: [true|false]` to enable/disable skeletons flee goal
 * `swimGoal: [true|false]` to enable/disable skeletons swim goal
