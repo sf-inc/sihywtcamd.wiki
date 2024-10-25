@@ -36,8 +36,7 @@ This is useful only for Skeletons, or other Undead ranged mobs.
 
 # Configuration
 
-The **General** configuration can be found in `.minecraft/config/sihywtcamd/undead.json`.  
-Every **General** changes are ***server-side***. This means you don't need the mod on the client to enable these.
+The **General** configuration can be found in `.minecraft/config/sihywtcamd/undead.json`.
 
 * `attackHeal: [true|false]` to enable/disable undead stealing health
 * `ignoreUndeadAttacks: [true|false]` to enable/disable undead ignoring undead attacks
