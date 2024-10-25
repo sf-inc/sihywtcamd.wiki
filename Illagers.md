@@ -10,7 +10,7 @@
 ## [[Pillager]]
 
 ### [🛡️​​​ More Common Piercing](Pillager#%EF%B8%8Fmore-common-piercing)
-### [👟 Fast Pillagers](Pillager#fast-pillagers)
+### [🎆​ Pillatrooper](Pillager#pillatrooper)
 
 ## [[Vindicator]]
 
@@ -37,5 +37,4 @@
 
 # Configuration
 
-The **Illagers** configuration can be found in `.minecraft/config/sihywtcamd/illagers.json`.  
-**Illagers** change are **all** ***server-side***. This means you don't need the mod on the client to enable these.
+The **Illagers** configuration can be found in `.minecraft/config/sihywtcamd/illagers.json`.
