@@ -19,8 +19,7 @@ A slime has the ability to merge only **once**. The bigger created slime will re
 
 # Configuration
 
-The configuration of the **Slime** can be found in `.minecraft/config/sihywtcamd/overworld.json`.  
-Every **Slime** changes are ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Slime** can be found in `.minecraft/config/sihywtcamd/overworld.json`.
 
 * `biggerSize: [true|false]` to enable/disable big slimes spawn
 * `canMerge: [true|false]` to enable/disable slimes merging ability
