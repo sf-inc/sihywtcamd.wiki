@@ -11,7 +11,6 @@ Shulker bullets can **cancel** the levitation effect.
 
 # Configuration
 
-The configuration of the **Shulker** can be found in `.minecraft/config/sihywtcamd/end.json`.  
-Every **Shulker** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Shulker** can be found in `.minecraft/config/sihywtcamd/end.json`.
 
 * `cancelLevitation: [true|false]` to enable/disable shulkers cancelling levitation ability
