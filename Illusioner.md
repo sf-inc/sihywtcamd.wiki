@@ -12,7 +12,6 @@ Illusioners can spawn in **Mansions**.
 
 # Configuration
 
-The configuration of the **Illusioner** can be found in `.minecraft/config/sihywtcamd/illagers.json`.  
-Every **Illusioner** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Illusioner** can be found in `.minecraft/config/sihywtcamd/illagers.json`.
 
 * `spawnInMansions: [true|false]` to enable/disable vindicators spawning in mansions
