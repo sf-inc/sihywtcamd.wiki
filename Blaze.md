@@ -12,7 +12,6 @@ Blazes set entities **on fire** on melee attacks.
 
 # Configuration
 
-The configuration of the **Blaze** can be found in `.minecraft/config/sihywtcamd/nether.json`.  
-Every **Blaze** changes are ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Blaze** can be found in `.minecraft/config/sihywtcamd/nether.json`.
 
 * `fireAttack: [true|false]` to enable/disable fire melee attacks of blazes
