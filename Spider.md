@@ -2,7 +2,8 @@
 
 # 🤰 Babies on Death
 
-Spiders can spawn **baby** Spiders on death.
+Spiders can spawn **baby** Spiders on death.  
+-> *In EXTENSIONS mod!* 🧩​
 
 ## Description
 
@@ -17,7 +18,8 @@ Spiders can spawn **baby** Spiders on death.
 
 # 👶​ Group of Babies
 
-Spiders can naturally spawn **baby** with others.
+Spiders can naturally spawn **baby** with others.  
+-> *In EXTENSIONS mod!* 🧩​
 
 ## Description
 
@@ -30,5 +32,5 @@ Spiders can naturally spawn **baby** with others.
 
 The configuration of the **Spider** can be found in `.minecraft/config/sihywtcamd_extensions/arthropods.json`.
 
-* `babyOnDeath: [true|false]` to enable/disable spiders spawning babies on death.
-* `babySpawnGroup: [true|false]` to enable/disable spiders spawning in group of babies.
+* `babyOnDeath: [true|false]` to enable/disable spiders spawning babies on death ***(EXTENSIONS)*** 🧩​
+* `babySpawnGroup: [true|false]` to enable/disable spiders spawning in group of babies  ***(EXTENSIONS)*** 🧩​
