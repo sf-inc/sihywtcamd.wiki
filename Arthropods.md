@@ -24,9 +24,10 @@
 
 ## [[Cave Spider]]
 
-### [👶 Babies 🧩​](Cave-Spider#babies)
-### [🏇 Jockey](Cave-Spider#jockey)
 ### [♾️ Natural Spawn](Cave-Spider#%EF%B8%8Fnatural-spawn)
+### [🤰 Babies on Death 🧩​](Cave-Spider#babies-on-death)
+### [👶​ Group of Babies 🧩​](Cave-Spider#group-of-babies)
+### [🏇 Jockey](Cave-Spider#jockey)
 
 # Configuration
 
