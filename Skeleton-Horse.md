@@ -28,8 +28,7 @@ This doesn't affect their speed alone or when ridden by players, as players ride
 
 # Configuration
 
-The configuration of the **Skeleton Horse** can be found in `.minecraft/config/sihywtcamd/skeletons.json`.  
-Every **Skeleton Horse** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Skeleton Horse** can be found in `.minecraft/config/sihywtcamd/skeletons.json`.
 
 * `skeletonsVariationOnTrap: [true|false]` to enable/disable skeletons variation on skeleton horse trap
 * `increasedSpeed: [true|false]` to enable/disable skeleton horses increased speed
