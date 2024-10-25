@@ -15,7 +15,6 @@ Endermen can deal **Blindness** on attack.
 
 # Configuration
 
-The configuration of the **Enderman** can be found in `.minecraft/config/sihywtcamd/end.json`.  
-Every **Enderman** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Enderman** can be found in `.minecraft/config/sihywtcamd/end.json`.
 
 * `blindnessAttack: [true|false]` to enable/disable blindess attacks of endermen
