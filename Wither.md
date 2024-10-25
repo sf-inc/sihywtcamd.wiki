@@ -39,8 +39,7 @@ Note that less Wither Skeletons can spawn if it didn't find a valid spawn positi
 
 # Configuration
 
-The configuration of the **Wither** can be found in `.minecraft/config/sihywtcamd/bosses.json`.  
-Every **Wither** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Wither** can be found in `.minecraft/config/sihywtcamd/bosses.json`.
 
 * `increasedHealth: [true|false]` to enable/disable increased withers' health
 * `stormyWeather: [true|false]` to enable/disable withers' weather change
