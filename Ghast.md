@@ -12,7 +12,8 @@ Ghasts' health is **increased** a lot.
 
 # ✨ Cosmetics
 
-Ghasts are **translucent**.
+Ghasts are **translucent**.  
+-> *In EXTENSIONS mod!* 🧩​
 
 ## Description
 
@@ -22,10 +23,8 @@ Some details like eyes and mouth have a more opaque texture to look better.
 
 # Configuration
 
-The configuration of the **Ghast** can be found in `.minecraft/config/sihywtcamd/nether.json`.  
-Every **Ghast** changes are ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Ghast** can be found in `.minecraft/config/sihywtcamd/nether.json`.
 
 * `increasedHealth: [true|false]` to enable/disable increased ghasts' health
 
-💭 Note that the configuration of the **Cosmetics** is not set with the configuration of the **Ghast**, see [Cosmetics](https://github.com/sf-inc/sihywtcamd/wiki/Cosmetics).  
-**Cosmetics** changes are ***client-side***. This means people on a server can enable it according to their preference.
+💭 Note that the configuration of the **Cosmetics** is not set with the configuration of the **Ghast**, see [Cosmetics](https://github.com/sf-inc/sihywtcamd/wiki/Cosmetics).
