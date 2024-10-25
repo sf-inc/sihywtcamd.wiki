@@ -27,5 +27,4 @@
 
 # Configuration
 
-The **Overworld** configuration can be found in `.minecraft/config/sihywtcamd/overworld.json`.  
-**Overworld** changes are **all** ***server-side***. This means you don't need the mod on the client to enable these.
+The **Overworld** configuration can be found in `.minecraft/config/sihywtcamd/overworld.json`.
