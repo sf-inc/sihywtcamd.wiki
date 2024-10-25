@@ -27,5 +27,4 @@
 
 # Configuration
 
-The **Undead** configuration can be found in `.minecraft/config/sihywtcamd/undead.json`.  
-Every **Undead** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The **Undead** configuration can be found in `.minecraft/config/sihywtcamd/undead.json`.
