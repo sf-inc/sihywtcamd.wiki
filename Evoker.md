@@ -20,8 +20,7 @@ It now has **36** of health *(18 hearts)*.
 
 # Configuration
 
-The configuration of the **Evoker** can be found in `.minecraft/config/sihywtcamd/illagers.json`.  
-Every **Evoker** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Evoker** can be found in `.minecraft/config/sihywtcamd/illagers.json`.
 
 * `stopArrows: [true|false]` to enable/disable evokers stopping projectiles
 * `increasedHealth: [true|false]` to enable/disable evokers increased health
