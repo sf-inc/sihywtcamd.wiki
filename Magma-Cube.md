@@ -12,7 +12,6 @@ Magma Cubes set entities **on fire** on melee attacks.
 
 # Configuration
 
-The configuration of the **Magma Cube** can be found in `.minecraft/config/sihywtcamd/nether.json`.  
-Every **Magma Cube** changes are ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Magma Cube** can be found in `.minecraft/config/sihywtcamd/nether.json`.
 
 * `fireCollision: [true|false]` to enable/disable fire attacks of magma cubes
