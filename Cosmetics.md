@@ -1,6 +1,7 @@
 # 🖼️ Textures
 
-Some mobs textures are made **translucent**.
+Some mobs textures are made **translucent**.  
+-> *In EXTENSIONS mod!* 🧩​
 
 ## Description
 
@@ -11,10 +12,9 @@ Some mobs textures are made **translucent**.
 
 # Configuration
 
-The configuration of the **Cosmetics** can be found in `.minecraft/config/sihywtcamd/cosmetics.json`.  
-**Cosmetics** changes are **all** ***client-side***. This means people on a server can enable it according to their preference.
+The configuration of the **Cosmetics** can be found in `.minecraft/config/sihywtcamd_extensions/cosmetics.json`.
 
-* `translucentAllay: [true|false]` to enable/disable translucent allays texture
-* `translucentGhast: [true|false]` to enable/disable translucent ghasts textures
-* `translucentPhantom: [true|false]` to enable/disable translucent phantoms texture
-* `translucentVex: [true|false]` to enable/disable translucent vexes textures
+* `translucentAllay: [true|false]` to enable/disable translucent allays texture ***(EXTENSIONS)*** 🧩​
+* `translucentGhast: [true|false]` to enable/disable translucent ghasts textures ***(EXTENSIONS)*** 🧩​
+* `translucentPhantom: [true|false]` to enable/disable translucent phantoms texture ***(EXTENSIONS)*** 🧩​
+* `translucentVex: [true|false]` to enable/disable translucent vexes textures ***(EXTENSIONS)*** 🧩​
