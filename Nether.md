@@ -24,5 +24,4 @@
 
 # Configuration
 
-The **Nether** configuration can be found in `.minecraft/config/sihywtcamd/nether.json`.  
-**Nether** changes are **all** ***server-side***. This means you don't need the mod on the client to enable these.
+The **Nether** configuration can be found in `.minecraft/config/sihywtcamd/nether.json`.
