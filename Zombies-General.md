@@ -78,8 +78,7 @@ Baby Zombies can spawn **riding** another baby Zombie.
 
 # Configuration
 
-The **General** configuration can be found in `.minecraft/config/sihywtcamd/zombies.json`.  
-Every **General** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The **General** configuration can be found in `.minecraft/config/sihywtcamd/zombies.json`.
 
 * `moreKnockbackResistance: [true|false]` to enable/disable zombies' increased knockback resistance
 * `spawnMoreReinforcement: [true|false]` to enable/disable zombies' increased reinforcements call chance
