@@ -10,7 +10,7 @@ Creepers explosions deal **Mining Fatigue** and **Weakness** effects to close pl
 This means 6 blocks for Creepers, and 9 blocks for Charged Creepers.
 * The effects are always **level 1**.
 * The duration of the effects depends on the distance of the target to the Creeper.  
-The closer it is, the longer it lasts *(not linearly)*. The maximum duration is **7.5s** (150 ticks).
+The closer it is, the longer it lasts *(not linearly)*. The maximum duration is **60s** by default.
 
 # 💥 Chain Explosions
 
@@ -23,9 +23,8 @@ When affected by an explosion, they ignite instead. This can chain creeper explo
 
 # Configuration
 
-The configuration of the **Creeper** can be found in `.minecraft/config/sihywtcamd/overworld.json`.  
-Every **Creeper** changes are ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Creeper** can be found in `.minecraft/config/sihywtcamd/overworld.json`.
 
-* `explosionFatigue: [true|false]` to enable/disable creeper explosions dealing Mining Fatigue
-* `explosionWeakness: [true|false]` to enable/disable creeper explosions dealing Weakness
+* `explosionFatigue: [0-300]` to set the duration of Mining Fatigue from creeper explosions in seconds *(0 disables it)*
+* `explosionWeakness: [0-300]` to set the duration of Weakness from creeper explosions in seconds *(0 disables it)*
 * `chainExplosions: [true|false]` to enable/disable creeper chain explosions
