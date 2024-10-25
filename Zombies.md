@@ -32,5 +32,4 @@
 
 # Configuration
 
-The **Zombies** configuration can be found in `.minecraft/config/sihywtcamd/zombies.json`.  
-**Zombies** changes are **all** ***server-side***. This means you don't need the mod on the client to enable these.
+The **Zombies** configuration can be found in `.minecraft/config/sihywtcamd/zombies.json`.
