@@ -12,7 +12,6 @@ Ravagers can spawn in **patrols**.
 
 # Configuration
 
-The configuration of the **Ravager** can be found in `.minecraft/config/sihywtcamd/illagers.json`.  
-Every **Ravager** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Ravager** can be found in `.minecraft/config/sihywtcamd/illagers.json`.
 
 * `spawnInPatrols: [true|false]` to enable/disable ravagers spawning in patrols
