@@ -7,8 +7,8 @@
 
 ## [General](Skeletons-General)
 
-### [👶 Baby](Skeletons-General#baby)
-### [⏩​ Baby Quick Attack](Skeletons-General#baby-quick-attack)
+### [👶 Baby 🧩​](Skeletons-General#baby)
+### [⏩​ Baby Quick Attack 🧩](Skeletons-General#baby-quick-attack)
 ### [💨 Flee Goal](Skeletons-General#flee-goal)
 ### [🏊 Swim Goal](Skeletons-General#swim-goal)
 
@@ -23,7 +23,7 @@
 
 ## [[Wither Skeleton]]
 
-### [👶 Baby](Wither-Skeleton#baby)
+### [👶 Baby 🧩](Wither-Skeleton#baby)
 ### [🏹 Bow](Wither-Skeleton#bow)
 ### [⚔️ Iron Sword](Wither-Skeleton#%EF%B8%8F-iron-sword)
 
@@ -34,6 +34,4 @@
 
 # Configuration
 
-The **Skeletons** configuration can be found in `.minecraft/config/sihywtcamd/skeletons.json`.  
-**Skeleton** changes are **almost all** ***server-side***. This means you don't need the mod on the client to enable these.  
-Some configuration is not server-side only, see [Skeletons General](Skeletons-General#configuration) and [Wither Skeleton](Wither-Skeleton#configuration) pages.
+The **Skeletons** configuration can be found in `.minecraft/config/sihywtcamd/skeletons.json` and `.minecraft/config/sihywtcamd_extensions/skeletons.json`.
