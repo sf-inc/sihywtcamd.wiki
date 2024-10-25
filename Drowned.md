@@ -28,8 +28,7 @@ Baby Drowned have a **10 to 20%** chance to spawn riding a Guardian depending on
 
 # Configuration
 
-The configuration of the **Drowned** can be found in `.minecraft/config/sihywtcamd/zombies.json`.  
-Every **Drowned** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Drowned** can be found in `.minecraft/config/sihywtcamd/zombies.json`.
 
 * `tridentSpawn: [true|false]` to enable/disable drowned's increased trident spawn
 * `highVelocity: [true|false]` to enable/disable drowned's increased velocity in water
