@@ -1,8 +1,21 @@
 ![Cave Spider](https://minecraft.wiki/images/CaveSpiderFace.png?e9f2d)
 
-# 👶 Babies
+# ♾️ Natural Spawn
 
-Cave Spiders can spawn **baby** Cave Spiders on death.
+Cave Spiders can spawn naturally in **caves**.
+
+## Description
+
+* Natural spawn as a monster.
+* Spawn in group of **1 to 3**.
+* Spawn **1.25x less** frequently than Spiders at most, but the deeper the more common.  
+  This means **1.25x less** frequently **at y=-64**, but **2.5x less** frequently **at y=0**.  
+  They can't spawn above y=64.
+
+# 🤰 Babies on Death
+
+Cave Spiders can spawn **baby** Cave Spiders on death.  
+-> *In EXTENSIONS mod!* 🧩​
 
 ## Description
 
@@ -16,6 +29,18 @@ Cave Spiders can spawn **baby** Cave Spiders on death.
   They also deal Poison for **5x less* time, falling from 7s/15s (normal/hard) to 1.4s/3s.
 * They don't drop loot, but drop experience.
 
+# 👶​ Group of Babies
+
+Cave Spiders can naturally spawn **baby** with others.  
+-> *In EXTENSIONS mod!* 🧩​
+
+## Description
+
+* Cave Spiders have **15%** chance to spawn baby *(if they can spawn naturally!)*.
+* When they do, they spawn with **2** others babies *(whom don't count in the spawn group)*.
+* Baby spiders have **2x less** health and deal **2x less** damages.
+* They don't drop loot, but drop experience.
+
 # 🏇 Jockey
 
 Cave Spiders can be **ridden** by a Skeleton.
@@ -26,24 +51,11 @@ Cave Spiders can be **ridden** by a Skeleton.
 * It can't spawn from a **spawner**.  
   This means natural spawn needs to be enabled.
 
-# ♾️ Natural Spawn
-
-Cave Spiders can spawn naturally in **caves**.
-
-## Description
-
-* Natural spawn as a monster.
-* Spawn in group of **1 to 3**.
-* Spawn **1.25x less** frequently than Spiders at most, but the deeper the more common.  
-  This means **1.25x less** frequently **at y=-64**, but **2.5x less** frequently **at y=0**.  
-  They can't spawn above y=64.
-
 # Configuration
 
-The configuration of the **Cave Spider** can be found in `.minecraft/config/sihywtcamd/arthropods.json`.  
-Almost every **Cave Spider** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Cave Spider** can be found in `.minecraft/config/sihywtcamd/arthropods.json` and `.minecraft/config/sihywtcamd_extensions/arthropods.json`.
 
-* `baby: [true|false]` to enable/disable cave spiders spawning babies on death.  
-  ⚠️ Clients need the mod to join the server with this config enabled!
-* `jockey: [true|false]` to enable/disable spawn of cave spider jockeys
 * `naturalSpawn: [true|false]` to enable/disable natural spawn of cave spiders
+* `babyOnDeath: [true|false]` to enable/disable cave spiders spawning babies on death ***(EXTENSIONS)*** 🧩​
+* `babySpawnGroup: [true|false]` to enable/disable cave spiders spawning in group of babies  ***(EXTENSIONS)*** 🧩​
+* `jockey: [true|false]` to enable/disable spawn of cave spider jockeys
