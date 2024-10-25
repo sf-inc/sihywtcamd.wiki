@@ -20,8 +20,7 @@ Vindicators can have a **speed bonus**.
 
 # Configuration
 
-The configuration of the **Vindicator** can be found in `.minecraft/config/sihywtcamd/illagers.json`.  
-Every **Vindicator** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Vindicator** can be found in `.minecraft/config/sihywtcamd/illagers.json`.
 
 * `spawnInPatrols: [true|false]` to enable/disable vindicators spawning in patrols
 * `speedBonus: [true|false]` to enable/disable vindicators speed bonus
