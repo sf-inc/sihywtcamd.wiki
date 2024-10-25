@@ -21,7 +21,8 @@ Vexes can spawn naturally in **Dark Forests**.
 
 # ✨ Cosmetics
 
-Vexes are **translucent**.
+Vexes are **translucent**.  
+-> *In EXTENSIONS mod!* 🧩​
 
 ## Description
 
@@ -31,11 +32,9 @@ Some details like eyes and eyebrows have a more opaque texture to look better.
 
 # Configuration
 
-The configuration of the **Vex** can be found in `.minecraft/config/sihywtcamd/overworld.json`.  
-Every **Vex** changes are ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Vex** can be found in `.minecraft/config/sihywtcamd/overworld.json`.
 
 * `dieWithEvoker: [true|false]` to enable/disable vexes death link with their summoner
 * `naturalSpawnDarkForest: [true|false]` to enable/disable natural spawn of vexes
 
-💭 Note that the configuration of the **Cosmetics** is not set with the configuration of the **Vex**, see [Cosmetics](https://github.com/sf-inc/sihywtcamd/wiki/Cosmetics).  
-**Cosmetics** changes are ***client-side***. This means people on a server can enable it according to their preference.
+💭 Note that the configuration of the **Cosmetics** is not set with the configuration of the **Vex**, see [Cosmetics](https://github.com/sf-inc/sihywtcamd/wiki/Cosmetics).
