@@ -6,12 +6,14 @@ General configuration applies to **every** Spider mob, unless explicitely specif
 
 # 🕸️ Web Projectiles
 
-Spiders can **shoot webs**.
+Spiders can **shoot webs**.  
+-> *In EXTENSIONS mod!* 🧩​
 
 ## Description
 
 * Every Spider mob can shoot webs at targets, with a similar behavior to Skeletons.
-* This goal has a range of **15 blocks**, and Spiders can switch to normal attacks if close.
+* This goal has a range of **15 blocks**, and Spiders can switch to normal melee attacks if close.
+* If the target is already in a Cobweb or a Messy Cobweb, the goal is cancelled to switch to melee attack.
 * Web projectiles spawn a **Messy Cobweb** on target.
   * If it doesn't touch a mob, nothing is spawned.
   * If the projectile touches **water** or fire, it is discarded.
@@ -20,8 +22,6 @@ Spiders can **shoot webs**.
 
 # Configuration
 
-The **General** configuration can be found in `.minecraft/config/sihywtcamd/arthropods.json`.  
-Every **General** change is ***both side***. This means it works only if the server and the client have them enabled.
+The **General** configuration can be found in `.minecraft/config/sihywtcamd_extensions/arthropods.json`.
 
-* `webProjectileGoal: [true|false]` to enable/disable spiders ability to shoot webs  
-  ⚠️ Clients need the mod to join the server with this config enabled!
+* `webProjectileGoal: [true|false]` to enable/disable spiders ability to shoot webs ***(EXTENSIONS)*** 🧩​
