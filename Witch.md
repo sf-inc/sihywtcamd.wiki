@@ -20,8 +20,7 @@ Witches can spawn **more** often.
 
 # Configuration
 
-The configuration of the **Witch** can be found in `.minecraft/config/sihywtcamd/illagers.json`.  
-Every **Witch** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Witch** can be found in `.minecraft/config/sihywtcamd/illagers.json`.
 
 * `fleeGoal: [true|false]` to enable/disable witches flee goal
 * `moreSpawn: [true|false]` to enable/disable witches increased spawn
