@@ -2,12 +2,13 @@
 
 # 👶 Baby
 
-Wither Skeletons can spawn **baby**.
+Wither Skeletons can spawn **baby**.  
+-> *In EXTENSIONS mod!* 🧩​
 
 ## Description
 
 * Wither Skeletons have a **20%** chance to spawn baby.
-* They are smaller, like any baby mob, so they can walk under **2 blocks** height.
+* They are 2x smaller, like any baby mob, so they can walk under **2 blocks** height.
 
 # 🏹 Bow
 
@@ -30,10 +31,8 @@ It has **5%** chance to drop, 2x more than Wither Skulls.
 
 # Configuration
 
-The configuration of the **Wither Skeleton** can be found in `.minecraft/config/sihywtcamd/skeletons.json`.  
-Almost every **Wither Skeleton** changes is ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Wither Skeleton** can be found in `.minecraft/config/sihywtcamd/skeletons.json` and `.minecraft/config/sihywtcamd_extensions/skeletons.json`.
 
-* `baby: [true|false]` to enable/disable spawn of baby wither skeletons  
-  ⚠️ Clients need the mod to join the server with this config enabled!
+* `baby: [true|false]` to enable/disable spawn of baby wither skeletons ***(EXTENSIONS)*** 🧩​
 * `bow: [true|false]` to enable/disable bows for wither skeletons
 * `ironSword: [true|false]` to enable/disable netherite swords for wither skeletons
