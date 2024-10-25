@@ -31,7 +31,8 @@ Phantoms can spawn in **End Cities**.
 
 # ✨ Cosmetics
 
-Phantoms are **translucent**.
+Phantoms are **translucent**.  
+-> *In EXTENSIONS mod!* 🧩​
 
 ## Description
 
@@ -39,12 +40,10 @@ The phantom texture has an opacity of **50%**.
 
 # Configuration
 
-The configuration of the **Phantom** can be found in `.minecraft/config/sihywtcamd/undead.json`.  
-Every **Phantom** change is ***server-side***. This means you don't need the mod on the client to enable these.
+The configuration of the **Phantom** can be found in `.minecraft/config/sihywtcamd/undead.json`.
 
 * `throughBlocks: [true|false]` to enable/disable phantoms phasing and targetting through blocks
 * `lightFear: [true|false]` to enable/disable phantoms fear of light
 * `spawnInEndCities: [true|false]` to enable/disable phantoms spawning in end cities
 
-💭 Note that the configuration of the **Cosmetics** is not set with the configuration of the **Phantom**, see [[Cosmetics]].  
-**Cosmetics** changes are ***client-side***. This means people on a server can enable it according to their preference.
+💭 Note that the configuration of the **Cosmetics** is not set with the configuration of the **Phantom**, see [[Cosmetics]].
