@@ -2,7 +2,7 @@
 
 You will find here more **detailed and technical** information about mob changes.
 
-Information present in the wiki shoud be **up-to-date** with the **latest** version of the mod.  
+Information present in the wiki shoud be **up-to-date** with the **v1.11.1** version of the mod.  
 If you find any outdated info, do not hesitate to tell me on my [Discord](https://discord.gg/eNwkve8k7c).
 
 ⚠️ The mod was split starting **v1.11** with [SIHYWTCAMD Extensions](https://modrinth.com/mod/difficulty-extensions) in order to be fully **server-side**! Do not hesitate to play with both for the full mod experience if players can have mods installed 😉  
