@@ -2,7 +2,7 @@
 ![Zombie Villager](https://minecraft.wiki/images/ZombieVillagerFace.png?054af)
 ![Drowned](https://minecraft.wiki/images/DrownedFace.png?44966)
 ![Husk](https://minecraft.wiki/images/HuskFace.png?8a09c)
-![Zombified Piglin](https://minecraft.wiki/images/thumb/ZombifiedPiglinFace.png/79px-ZombifiedPiglinFace.png?f3bd0)
+![Zombified Piglin](https://minecraft.wiki/images/thumb/ZombifiedPiglinFace.png/94px-ZombifiedPiglinFace.png?f1497)
 ![Zombie Horse](https://minecraft.wiki/images/ZombieHorseFace.png?728b9)
 
 # Navigation
@@ -24,6 +24,10 @@
 ### [🔱 More Tridents](Drowned#-more-tridents)
 ### [🏊 Fast Drowned in Water](Drowned#fast-drowned-in-water)
 ### [🏇 Jockey](Drowned#jockey)
+
+## [[Zombified Piglin]]
+
+### [😤​ Brute Variant](Zombified-Piglin#-brute-variant)
 
 ## [[Zombie Horse]]
 
