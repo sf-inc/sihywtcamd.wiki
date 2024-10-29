@@ -13,7 +13,8 @@
 ## [[Slime]]
 
 ### [🔎 Big](Slime#big)
-### [♻️ Fusion](Slime#%EF%B8%8Ffusion)
+### [🍄​ Fusion](Slime#fusion)
+### [♻️​ Magma Cube Conversion](Slime#%EF%B8%8F-magma-cube-conversion)
 
 ## [[Vex]]
 
