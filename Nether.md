@@ -7,7 +7,8 @@
 
 ## [[Blaze]]
 
-### [♨️ Fire Attack](Blaze#%EF%B8%8Ffire-attack)  
+### [♨️ Fire Attack](Blaze#%EF%B8%8Ffire-attack)
+### [👣 Reduced Follow Range](Blaze#-reduced-follow-range)
 
 ## [[Ghast]]
 
@@ -16,6 +17,7 @@
 ## [[Magma Cube]]
 
 ### [♨️ Fire Collision](Magma-Cube#%EF%B8%8Ffire-collision)
+### [♻️​ Slime Conversion](Magma-Cube#%EF%B8%8F-slime-conversion)
 
 ## [[Piglin]]
 
