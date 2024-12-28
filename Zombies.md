@@ -11,7 +11,6 @@
 
 ### [🪨​ Increased Knockback Resistance](Zombies-General#-increased-knockback-resistance)
 ### [🧟​​ More Reinforcements](Zombies-General#-more-reinforcements)
-### [​🟰​​​ Same Type Reinforcement](Zombies-General#-same-type-reinforcement)
 ### [🧬​​ Attributes Variations](Zombies-General#-attributes-variations)
 ### [🗼​​​ Baby Tower](Zombies-General#-baby-tower)
 
