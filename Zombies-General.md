@@ -25,14 +25,6 @@ Zombies have an increased chance to **Call Reinforcements**.
 * Every Zombie mob have a random chance to Call Reinforcements of **20 to 40%**.
 * This **replaces** the vanilla base value which was 0 to 10%.
 
-# ​🟰​​​ Same Type Reinforcement
-
-Zombies can Call Reinforcement of the **same type**.
-
-## Description
-
-Every Zombie mob have a **50%** chance to Call Reinforcement of the same Zombie type, instead of a regular Zombie.
-
 # 🧬​​ Attributes Variations
 
 Zombies can have different **attributes bonuses**.
@@ -82,6 +74,5 @@ The **General** configuration can be found in `.minecraft/config/sihywtcamd/zomb
 
 * `moreKnockbackResistance: [true|false]` to enable/disable zombies' increased knockback resistance
 * `spawnMoreReinforcement: [true|false]` to enable/disable zombies' increased reinforcements call chance
-* `sameTypeReinforcement: [true|false]` to enable/disable zombies' reinforcements of the same type
 * `attributeVariations: [true|false]` to enable/disable zombies' attributes variations
 * `babyTowerHeight: [0-9]` to set the maximum number of baby zombies spawning on top of a baby zombie *(0 disables it)*
